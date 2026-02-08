@@ -1,0 +1,12 @@
+# Copy to .dev.vars and fill in values
+
+# Google OAuth (same as memo app)
+GOOGLE_CLIENT_ID=your-google-client-id
+GOOGLE_CLIENT_SECRET=your-google-client-secret
+
+# Apple Sign-In
+APPLE_SERVICES_ID=com.sofish.openmemo.web
+IOS_BUNDLE_ID=com.sofish.openmemo
+
+# Session secrets (generate with: openssl rand -base64 32)
+SESSION_SECRET_CURRENT=your-session-secret-here

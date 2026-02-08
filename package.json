@@ -1,0 +1,17 @@
+{
+  "name": "memo-pf",
+  "version": "1.0.0",
+  "description": "Private-first Memo backend with E2EE sync via Cloudflare R2",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:staging": "wrangler deploy --env staging"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260207.0",
+    "hono": "^4.11.8",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.63.0"
+  }
+}
